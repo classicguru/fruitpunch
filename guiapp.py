@@ -4,7 +4,7 @@ import customtkinter as ctk
 from pytubefix import YouTube
 
 app = ctk.CTk()
-app.title("YouTube Downloader")
+app.title("Fruit Punch")
 app.geometry("460x260")
 
 url_box = ctk.CTkEntry(app, placeholder_text="Paste YouTube URL here...", width=380)
